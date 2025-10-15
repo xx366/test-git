@@ -1,0 +1,23 @@
+{
+  "name": "vue-course-platform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "element-plus": "^2.8.0",
+    "mockjs": "^1.1.0",
+    "pinia": "^2.1.6",
+    "vue": "^3.4.0",
+    "vue-router": "^4.3.0"
+  },
+  "devDependencies": {
+    "sass": "^1.93.2",
+    "vite": "^5.0.0"
+  }
+}
